@@ -1,16 +1,20 @@
-## Hi there 👋
+# Oii! Eu sou a Griselda 👋
 
-<!--
-**GriseldaJusto/GriseldaJusto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação - UFSCar  
+💻 Desenvolvedora Fullstack e Mobile  
+📱 Experiência com Java, React, TypeScript, Node.js e Python  
+🚀 Interesse em desenvolvimento web, mobile, IoT e acessibilidade
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
+- React
+- TypeScript
+- Node.js
+- Python
+- Java
+- Spring Boot
+- JavaScript
+- MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contato
+- LinkedIn: www.linkedin.com/in/griselda-justo
+- Email: karensillericojusto@gmail.com
